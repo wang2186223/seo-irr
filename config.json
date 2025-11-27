@@ -1,12 +1,12 @@
 {
   "version": "1.2.8",
   "site": {
-    "name": "Moboreader Novel",
+    "name": "irresistibleseduction Free Novel",
     "description": "Free Werewolf Novels for American Women",
-    "url": "https://www.moboreader.top",
+    "url": "https://www.irresistibleseduction.top",
     "next_chapter_domain": "https://www.xixifreenovel.com",
     "language": "en-US",
-    "author": "Moboreader Novel Team"
+    "author": "irresistibleseduction Free Novel Team"
   },
   "build": {
     "source_path": "source",
@@ -18,7 +18,7 @@
   "seo": {
     "keywords": ["werewolf novels", "free novels", "romance novels", "shifter books", "paranormal romance"],
     "description_template": "Read {title} by {author} - Free werewolf novel online. {description}",
-    "title_template": "{title} - {author} | Moboreader Novel"
+    "title_template": "{title} - {author} | irresistibleseduction Free Novel"
   },
   "analytics": {
     "google_analytics_id": "G-EWY8W7MKKM",
